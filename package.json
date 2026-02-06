@@ -3,9 +3,13 @@
     "displayName": "@xtia/rgba Swatches",
     "version": "0.1.0",
     "publisher": "xtia",
+    "repository": {
+        "type": "github",
+        "url": "https://github.com/tiadrop/rgba-vscode"
+    },
     "description": "Colour swatches for @xtia/rgba's C.xff5733 syntax",
     "engines": {
-        "vscode": "^1.109.0"
+        "vscode": "^1.60.0"
     },
     "icon": "./icon.png",
     "categories": [
@@ -25,7 +29,7 @@
         "watch": "tsc -watch -p ./"
     },
     "devDependencies": {
-        "@types/vscode": "^1.109.0",
+        "@types/vscode": "^1.60.0",
         "typescript": "^5.9.3"
     },
     "dependencies": {
