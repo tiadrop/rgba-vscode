@@ -1,0 +1,34 @@
+{
+    "name": "xtia-rgba-swatches",
+    "displayName": "@xtia/rgba Swatches",
+    "version": "0.1.0",
+    "publisher": "xtia",
+    "description": "Colour swatches for @xtia/rgba's C.xff5733 syntax",
+    "engines": {
+        "vscode": "^1.109.0"
+    },
+    "icon": "./icon.png",
+    "categories": [
+        "Other"
+    ],
+    "main": "./out/extension.js",
+    "activationEvents": [
+        "onLanguage:typescript",
+        "onLanguage:javascript",
+        "onLanguage:typescriptreact",
+        "onLanguage:javascriptreact"
+    ],
+    "contributes": {},
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.109.0",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@xtia/rgba": "^1.2.0"
+    }
+}
